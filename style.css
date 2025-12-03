@@ -1,0 +1,38 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --branco: #fff;
+    --preto: #000;
+    --fundo-site: #f3f2f2;
+    --cafe: #5c2702;
+    --caramelo: #9d5623;
+    --bege: #c89c7c;
+    --verde: #6b8e23;
+}
+
+body{
+    background-color: var(--fundo-site);
+}
+
+/* HEADER */
+header{
+    width: 100%;
+}
+
+header>div.container-flex{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 165px;
+    background-color: aqua;
+}
+
+.container-flex{
+    width: 85%;
+    max-width: 1440px;
+    margin: 0 auto;
+}
